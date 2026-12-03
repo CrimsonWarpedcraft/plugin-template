@@ -3,7 +3,7 @@ minecraft = "26.3"
 # Keep the full stable Paper API pin explicit for Dependabot.
 paper = "26.3.build.262-stable"
 checkstyle = "14.4.0"
-spotbugs = "6.5.13"
+spotbugs = "6.5.15"
 spotbugs-annotations = "4.10.5"
 findsecbugs = "1.14.0"
 shadow = "9.6.1"
